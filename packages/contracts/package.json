@@ -13,7 +13,7 @@
     "test:py": "node scripts/test-py.mjs"
   },
   "devDependencies": {
-    "ajv": "^8.17.1",
+    "ajv": "^8.21.0",
     "ajv-formats": "^3.0.1",
     "json-schema-to-typescript": "^15.0.4"
   },
